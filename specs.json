@@ -1,0 +1,2815 @@
+{
+  "version": "2026-12",
+  "unit": "mm",
+  "ptPerMm": 2.834645669291339,
+  "count": 71,
+  "specs": [
+    {
+      "slug": "avery-5160",
+      "shortCode": "5160",
+      "name": "Avery 5160 Compatible — Address Labels 2.625\" × 1\" (30-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "labelWidthMm": 66.675,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.762,
+      "pitchXMm": 69.85,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Mailing & address labels",
+        "Holiday cards",
+        "Small parcel return labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 5160",
+        "Avery® 5260",
+        "Avery® 5660",
+        "Avery® 5960",
+        "Avery® 8160",
+        "Avery® 8460",
+        "Avery® 18160",
+        "OnlineLabels® OL875",
+        "OnlineLabels® OL875WX",
+        "SheetLabels® SL100",
+        "WorldLabel® WL-875",
+        "WorldLabel® WL-875WX",
+        "Uline® S-5042",
+        "Uline® S-19297"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5160"
+    },
+    {
+      "slug": "avery-5161",
+      "shortCode": "5161",
+      "name": "Avery 5161 Compatible — Address Labels 4\" × 1\" (20-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 10,
+      "perSheet": 20,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Long street addresses",
+        "Warehouse shelf strips",
+        "File folder spines"
+      ],
+      "compatibleSkus": [
+        "Avery® 5161",
+        "Avery® 5261",
+        "Avery® 8161",
+        "OnlineLabels® OL100",
+        "SheetLabels® SL101",
+        "WorldLabel® WL-100"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5161"
+    },
+    {
+      "slug": "avery-5162",
+      "shortCode": "5162",
+      "name": "Avery 5162 Compatible — Address Labels 4\" × 1.333\" (14-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 33.858,
+      "marginTopMm": 21.158,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 33.858,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Multi-line business addresses",
+        "Bulk mailers",
+        "Product specification stickers"
+      ],
+      "compatibleSkus": [
+        "Avery® 5162",
+        "Avery® 5262",
+        "Avery® 5962",
+        "Avery® 8162",
+        "OnlineLabels® OL125",
+        "SheetLabels® SL102",
+        "WorldLabel® WL-125"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5162"
+    },
+    {
+      "slug": "avery-5163",
+      "shortCode": "5163",
+      "name": "Avery 5163 Compatible — Shipping Labels 4\" × 2\" (10-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 5,
+      "perSheet": 10,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 50.8,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Ecommerce shipping boxes",
+        "Bin & tote barcodes",
+        "Carton ID labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 5163",
+        "Avery® 5263",
+        "Avery® 5963",
+        "Avery® 8163",
+        "Avery® 8463",
+        "OnlineLabels® OL150",
+        "SheetLabels® SL103",
+        "WorldLabel® WL-150",
+        "Uline® S-5044"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5163"
+    },
+    {
+      "slug": "avery-5164",
+      "shortCode": "5164",
+      "name": "Avery 5164 Compatible — Large Shipping Labels 4\" × 3.333\" (6-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 3,
+      "perSheet": 6,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 84.658,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 84.658,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Large corrugated shipping cartons",
+        "Pallet manifests",
+        "Custom product labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 5164",
+        "Avery® 5264",
+        "Avery® 8164",
+        "Avery® 8464",
+        "OnlineLabels® OL175",
+        "SheetLabels® SL104",
+        "WorldLabel® WL-175",
+        "Uline® S-5045"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5164"
+    },
+    {
+      "slug": "avery-5165",
+      "shortCode": "5165",
+      "name": "Avery 5165 Compatible — Full Sheet Labels 8.5\" × 11\" (1-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 215.9,
+      "labelHeightMm": 279.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 215.9,
+      "pitchYMm": 279.4,
+      "cornerRadiusMm": 0,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Full-page warehouse signs",
+        "Pallet placards",
+        "Custom cut stickers"
+      ],
+      "compatibleSkus": [
+        "Avery® 5165",
+        "Avery® 5265",
+        "Avery® 8165",
+        "OnlineLabels® OL177",
+        "SheetLabels® SL105",
+        "WorldLabel® WL-1750",
+        "Uline® S-5046"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5165"
+    },
+    {
+      "slug": "avery-5167",
+      "shortCode": "5167",
+      "name": "Avery 5167 Compatible — Return Address Labels 1.75\" × 0.5\" (80-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 4,
+      "rows": 20,
+      "perSheet": 80,
+      "labelWidthMm": 44.45,
+      "labelHeightMm": 12.7,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 7.62,
+      "pitchXMm": 52.705,
+      "pitchYMm": 12.7,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Return address stickers",
+        "Micro asset tags",
+        "Jewelry & cable tags"
+      ],
+      "compatibleSkus": [
+        "Avery® 5167",
+        "Avery® 5267",
+        "Avery® 8167",
+        "OnlineLabels® OL25",
+        "SheetLabels® SL107",
+        "WorldLabel® WL-25"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5167"
+    },
+    {
+      "slug": "avery-5168",
+      "shortCode": "5168",
+      "name": "Avery 5168 Compatible — Large Shipping Labels 3.5\" × 5\" (4-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 2,
+      "perSheet": 4,
+      "labelWidthMm": 88.9,
+      "labelHeightMm": 127,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 12.7,
+      "pitchXMm": 101.6,
+      "pitchYMm": 127,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Oversized parcel shipping",
+        "Moving box inventory",
+        "Crate labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 5168",
+        "OnlineLabels® OL200",
+        "SheetLabels® SL108"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5168"
+    },
+    {
+      "slug": "avery-5195",
+      "shortCode": "5195",
+      "name": "Avery 5195 Compatible — Return Address Labels 1.75\" × 0.667\" (60-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 4,
+      "rows": 15,
+      "perSheet": 60,
+      "labelWidthMm": 44.45,
+      "labelHeightMm": 16.942,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 7.62,
+      "pitchXMm": 52.705,
+      "pitchYMm": 16.942,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Small SKU barcodes",
+        "Return addresses",
+        "Sample vial labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 5195",
+        "Avery® 8195",
+        "OnlineLabels® OL32",
+        "SheetLabels® SL115"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5195"
+    },
+    {
+      "slug": "avery-5260",
+      "shortCode": "5260",
+      "name": "Avery 5260 Compatible — Easy Peel Address Labels 2.625\" × 1\" (30-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "labelWidthMm": 66.675,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.762,
+      "pitchXMm": 69.85,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "High-volume mailings",
+        "Office envelope batches",
+        "Small SKU stickers"
+      ],
+      "compatibleSkus": [
+        "Avery® 5260",
+        "Avery® 5160",
+        "Avery® 8160",
+        "OnlineLabels® OL875",
+        "SheetLabels® SL100",
+        "WorldLabel® WL-875"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5260"
+    },
+    {
+      "slug": "avery-5262",
+      "shortCode": "5262",
+      "name": "Avery 5262 Compatible — Easy Peel Address Labels 4\" × 1.333\" (14-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 33.858,
+      "marginTopMm": 21.158,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 33.858,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Commercial mailers",
+        "Folder labels",
+        "Inventory bin IDs"
+      ],
+      "compatibleSkus": [
+        "Avery® 5262",
+        "Avery® 5162",
+        "Avery® 8162",
+        "OnlineLabels® OL125",
+        "SheetLabels® SL102",
+        "WorldLabel® WL-125"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5262"
+    },
+    {
+      "slug": "avery-5263",
+      "shortCode": "5263",
+      "name": "Avery 5263 Compatible — TrueBlock Shipping Labels 4\" × 2\" (10-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 5,
+      "perSheet": 10,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 50.8,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Reusing shipping boxes",
+        "FBA carton labels",
+        "Warehouse tote labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 5263",
+        "Avery® 5163",
+        "Avery® 8163",
+        "OnlineLabels® OL150",
+        "SheetLabels® SL103",
+        "WorldLabel® WL-150"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5263"
+    },
+    {
+      "slug": "avery-5264",
+      "shortCode": "5264",
+      "name": "Avery 5264 Compatible — TrueBlock Shipping Labels 4\" × 3.333\" (6-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 3,
+      "perSheet": 6,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 84.658,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 84.658,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Large box re-labeling",
+        "Freight dispatch",
+        "Product spec plates"
+      ],
+      "compatibleSkus": [
+        "Avery® 5264",
+        "Avery® 5164",
+        "Avery® 8164",
+        "OnlineLabels® OL175",
+        "SheetLabels® SL104",
+        "WorldLabel® WL-175"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5264"
+    },
+    {
+      "slug": "avery-5267",
+      "shortCode": "5267",
+      "name": "Avery 5267 Compatible — Easy Peel Return Address 1.75\" × 0.5\" (80-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 4,
+      "rows": 20,
+      "perSheet": 80,
+      "labelWidthMm": 44.45,
+      "labelHeightMm": 12.7,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 7.62,
+      "pitchXMm": 52.705,
+      "pitchYMm": 12.7,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Compact return addresses",
+        "Price tags",
+        "Shelf slot tags"
+      ],
+      "compatibleSkus": [
+        "Avery® 5267",
+        "Avery® 5167",
+        "Avery® 8167",
+        "OnlineLabels® OL25",
+        "SheetLabels® SL107",
+        "WorldLabel® WL-25"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5267"
+    },
+    {
+      "slug": "avery-5366",
+      "shortCode": "5366",
+      "name": "Avery 5366 Compatible — File Folder Labels 3.4375\" × 0.667\" (30-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 15,
+      "perSheet": 30,
+      "labelWidthMm": 87.313,
+      "labelHeightMm": 16.942,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 15.875,
+      "pitchXMm": 96.837,
+      "pitchYMm": 16.942,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Legal & medical file folders",
+        "Archive box tabs",
+        "Client dossier indexing"
+      ],
+      "compatibleSkus": [
+        "Avery® 5366",
+        "Avery® 5066",
+        "OnlineLabels® OL225",
+        "SheetLabels® SL5366"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5366"
+    },
+    {
+      "slug": "avery-5395",
+      "shortCode": "5395",
+      "name": "Avery 5395 Compatible — Name Badge Labels 3.375\" × 2.333\" (8-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 4,
+      "perSheet": 8,
+      "labelWidthMm": 85.725,
+      "labelHeightMm": 59.258,
+      "marginTopMm": 21.158,
+      "marginLeftMm": 19.05,
+      "pitchXMm": 92.075,
+      "pitchYMm": 59.258,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Conference attendee badges",
+        "Event check-in QR tags",
+        "Visitor passes"
+      ],
+      "compatibleSkus": [
+        "Avery® 5395",
+        "Avery® 8395",
+        "OnlineLabels® OL5395",
+        "SheetLabels® SL111"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-5395"
+    },
+    {
+      "slug": "avery-8160",
+      "shortCode": "8160",
+      "name": "Avery 8160 Compatible — Inkjet Address Labels 2.625\" × 1\" (30-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "labelWidthMm": 66.675,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.762,
+      "pitchXMm": 69.85,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Inkjet mailing lists",
+        "Client newsletters",
+        "Etsy thank-you stickers"
+      ],
+      "compatibleSkus": [
+        "Avery® 8160",
+        "Avery® 5160",
+        "Avery® 5260",
+        "Avery® 8460",
+        "OnlineLabels® OL875",
+        "SheetLabels® SL100",
+        "WorldLabel® WL-875"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-8160"
+    },
+    {
+      "slug": "avery-8161",
+      "shortCode": "8161",
+      "name": "Avery 8161 Compatible — Inkjet Address Labels 4\" × 1\" (20-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 10,
+      "perSheet": 20,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Wide address labels",
+        "Shelf barcode strips",
+        "Binder labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 8161",
+        "Avery® 5161",
+        "OnlineLabels® OL100",
+        "SheetLabels® SL101",
+        "WorldLabel® WL-100"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-8161"
+    },
+    {
+      "slug": "avery-8162",
+      "shortCode": "8162",
+      "name": "Avery 8162 Compatible — Inkjet Address Labels 4\" × 1.333\" (14-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 33.858,
+      "marginTopMm": 21.158,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 33.858,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Large envelope addresses",
+        "Bottle & jar labels",
+        "Office mailings"
+      ],
+      "compatibleSkus": [
+        "Avery® 8162",
+        "Avery® 5162",
+        "Avery® 5262",
+        "OnlineLabels® OL125",
+        "SheetLabels® SL102",
+        "WorldLabel® WL-125"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-8162"
+    },
+    {
+      "slug": "avery-8163",
+      "shortCode": "8163",
+      "name": "Avery 8163 Compatible — Inkjet Shipping Labels 4\" × 2\" (10-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 5,
+      "perSheet": 10,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 50.8,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Home office shipping",
+        "Small batch fulfillment",
+        "Storage bin labels"
+      ],
+      "compatibleSkus": [
+        "Avery® 8163",
+        "Avery® 5163",
+        "Avery® 5263",
+        "OnlineLabels® OL150",
+        "SheetLabels® SL103",
+        "WorldLabel® WL-150"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-8163"
+    },
+    {
+      "slug": "avery-8164",
+      "shortCode": "8164",
+      "name": "Avery 8164 Compatible — Inkjet Shipping Labels 4\" × 3.333\" (6-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 3,
+      "perSheet": 6,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 84.658,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 4.127,
+      "pitchXMm": 106.045,
+      "pitchYMm": 84.658,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Large priority parcels",
+        "Moving box labels",
+        "Craft packaging"
+      ],
+      "compatibleSkus": [
+        "Avery® 8164",
+        "Avery® 5164",
+        "Avery® 5264",
+        "OnlineLabels® OL175",
+        "SheetLabels® SL104",
+        "WorldLabel® WL-175"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-8164"
+    },
+    {
+      "slug": "avery-8167",
+      "shortCode": "8167",
+      "name": "Avery 8167 Compatible — Inkjet Return Address 1.75\" × 0.5\" (80-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 4,
+      "rows": 20,
+      "perSheet": 80,
+      "labelWidthMm": 44.45,
+      "labelHeightMm": 12.7,
+      "marginTopMm": 12.7,
+      "marginLeftMm": 7.62,
+      "pitchXMm": 52.705,
+      "pitchYMm": 12.7,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Return address stickers",
+        "Micro SKU labels",
+        "Part drawer dividers"
+      ],
+      "compatibleSkus": [
+        "Avery® 8167",
+        "Avery® 5167",
+        "Avery® 5267",
+        "OnlineLabels® OL25",
+        "SheetLabels® SL107",
+        "WorldLabel® WL-25"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-8167"
+    },
+    {
+      "slug": "avery-22806",
+      "shortCode": "22806",
+      "name": "Avery 22806 Compatible — Print-to-the-Edge Square 2\" × 2\" (12-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 4,
+      "perSheet": 12,
+      "labelWidthMm": 50.8,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 19.05,
+      "marginLeftMm": 15.875,
+      "pitchXMm": 66.675,
+      "pitchYMm": 63.5,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "QR code stickers",
+        "Candle & jar top seals",
+        "Square SKU tags"
+      ],
+      "compatibleSkus": [
+        "Avery® 22806",
+        "OnlineLabels® OL5100",
+        "SheetLabels® SL523"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-22806"
+    },
+    {
+      "slug": "avery-22807",
+      "shortCode": "22807",
+      "name": "Avery 22807 Compatible — Round Labels 2\" Diameter (12-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 4,
+      "perSheet": 12,
+      "labelWidthMm": 50.8,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 19.05,
+      "marginLeftMm": 15.875,
+      "pitchXMm": 66.675,
+      "pitchYMm": 63.5,
+      "cornerRadiusMm": 25.4,
+      "shape": "round",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Round bakery & coffee seals",
+        "Jar lid labels",
+        "Round QR promotions"
+      ],
+      "compatibleSkus": [
+        "Avery® 22807",
+        "Avery® 22817",
+        "OnlineLabels® OL5375",
+        "SheetLabels® SL528"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-22807"
+    },
+    {
+      "slug": "avery-22808",
+      "shortCode": "22808",
+      "name": "Avery 22808 Compatible — Oval Labels 2\" × 3.333\" (8-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 2,
+      "rows": 4,
+      "perSheet": 8,
+      "labelWidthMm": 84.658,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 19.05,
+      "marginLeftMm": 17.462,
+      "pitchXMm": 96.266,
+      "pitchYMm": 63.5,
+      "cornerRadiusMm": 16,
+      "shape": "oval",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Soap & cosmetic packaging",
+        "Jar front labels",
+        "Gift basket tags"
+      ],
+      "compatibleSkus": [
+        "Avery® 22808",
+        "OnlineLabels® OL625",
+        "SheetLabels® SL530"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-22808"
+    },
+    {
+      "slug": "avery-22816",
+      "shortCode": "22816",
+      "name": "Avery 22816 Compatible — Round Labels 1.5\" Diameter (24-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 4,
+      "rows": 6,
+      "perSheet": 24,
+      "labelWidthMm": 38.1,
+      "labelHeightMm": 38.1,
+      "marginTopMm": 15.875,
+      "marginLeftMm": 14.287,
+      "pitchXMm": 49.733,
+      "pitchYMm": 41.91,
+      "cornerRadiusMm": 19,
+      "shape": "round",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Bottle cap seals",
+        "Color-coded QC dots",
+        "Mini QR stickers"
+      ],
+      "compatibleSkus": [
+        "Primary Stock 22816",
+        "Generic / Third-Party Packs 24-up US Letter (38×38mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-22816"
+    },
+    {
+      "slug": "avery-22822",
+      "shortCode": "22822",
+      "name": "Avery 22822 Compatible — Rectangle Product Labels 2.25\" × 1\" (24-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 8,
+      "perSheet": 24,
+      "labelWidthMm": 57.15,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 15.875,
+      "marginLeftMm": 12.7,
+      "pitchXMm": 66.675,
+      "pitchYMm": 31.75,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Retail price & SKU tags",
+        "Soap bar wraps",
+        "Sample sachets"
+      ],
+      "compatibleSkus": [
+        "Primary Stock 22822",
+        "Generic / Third-Party Packs 24-up US Letter (57×25mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-22822"
+    },
+    {
+      "slug": "avery-94107",
+      "shortCode": "94107",
+      "name": "Avery 94107 Compatible — Square Merchandising Labels 2\" × 2\" (12-up)",
+      "category": "us-letter",
+      "categoryLabel": "US Letter (8.5 × 11 in)",
+      "isThermal": false,
+      "pageSizeName": "US Letter (8.5\" × 11\")",
+      "pageWidthMm": 215.9,
+      "pageHeightMm": 279.4,
+      "cols": 3,
+      "rows": 4,
+      "perSheet": 12,
+      "labelWidthMm": 50.8,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 19.05,
+      "marginLeftMm": 15.875,
+      "pitchXMm": 66.675,
+      "pitchYMm": 63.5,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "HP LaserJet",
+        "Brother HL-L2350DW",
+        "Canon PIXMA",
+        "Epson EcoTank"
+      ],
+      "useCases": [
+        "Square QR inventory tags",
+        "Boutique box seals",
+        "Ingredient labels"
+      ],
+      "compatibleSkus": [
+        "Primary Stock 94107",
+        "Generic / Third-Party Packs 12-up US Letter (51×51mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/avery-94107"
+    },
+    {
+      "slug": "a4-l7159",
+      "shortCode": "L7159",
+      "name": "Avery L7159 Compatible — Address Labels 63.5 × 33.9 mm (24-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 8,
+      "perSheet": 24,
+      "labelWidthMm": 63.5,
+      "labelHeightMm": 33.9,
+      "marginTopMm": 12.9,
+      "marginLeftMm": 7.2,
+      "pitchXMm": 66,
+      "pitchYMm": 33.9,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "EU envelope addressing",
+        "Compact product labels",
+        "Retail shelf tags"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7159",
+        "Avery® EU/UK J8159",
+        "Herma® 4359",
+        "Herma® 4452"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7159"
+    },
+    {
+      "slug": "a4-l7160",
+      "shortCode": "L7160",
+      "name": "Avery L7160 Compatible — Address Labels 63.5 × 38.1 mm (21-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 7,
+      "perSheet": 21,
+      "labelWidthMm": 63.5,
+      "labelHeightMm": 38.1,
+      "marginTopMm": 15.1,
+      "marginLeftMm": 7.2,
+      "pitchXMm": 66,
+      "pitchYMm": 38.1,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "UK & EU business mailings",
+        "SKU barcode labels",
+        "Order fulfillment"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7160",
+        "Avery® EU/UK J8160",
+        "Avery® EU/UK L7160REV",
+        "Herma® 4360",
+        "Herma® 4270",
+        "Herma® 4453",
+        "Sigel® LA110"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7160"
+    },
+    {
+      "slug": "a4-l7161",
+      "shortCode": "L7161",
+      "name": "Avery L7161 Compatible — Address Labels 63.5 × 46.6 mm (18-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 6,
+      "perSheet": 18,
+      "labelWidthMm": 63.5,
+      "labelHeightMm": 46.6,
+      "marginTopMm": 8.7,
+      "marginLeftMm": 7.2,
+      "pitchXMm": 66,
+      "pitchYMm": 46.6,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Multi-line international addresses",
+        "Inventory bin tags",
+        "QR asset tags"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7161",
+        "Herma® 4362"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7161"
+    },
+    {
+      "slug": "a4-l7162",
+      "shortCode": "L7162",
+      "name": "Avery L7162 Compatible — Address Labels 99.1 × 33.9 mm (16-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 8,
+      "perSheet": 16,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 33.9,
+      "marginTopMm": 12.9,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 33.9,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Wide postal addresses",
+        "Ring binder labels",
+        "Shelf edge strips"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7162",
+        "Herma® 4363"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7162"
+    },
+    {
+      "slug": "a4-l7163",
+      "shortCode": "L7163",
+      "name": "Avery L7163 Compatible — Address & Parcel Labels 99.1 × 38.1 mm (14-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 38.1,
+      "marginTopMm": 15.1,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 38.1,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "International parcel dispatch",
+        "Warehouse SKU strips",
+        "Bulk invoice labels"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7163",
+        "Avery® EU/UK J8163",
+        "Herma® 4361",
+        "Herma® 4272",
+        "Herma® 4454",
+        "Sigel® LA115"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7163"
+    },
+    {
+      "slug": "a4-l7164",
+      "shortCode": "L7164",
+      "name": "Avery L7164 Compatible — Media & Product Labels 63.5 × 72 mm (12-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 4,
+      "perSheet": 12,
+      "labelWidthMm": 63.5,
+      "labelHeightMm": 72,
+      "marginTopMm": 4.5,
+      "marginLeftMm": 7.2,
+      "pitchXMm": 66,
+      "pitchYMm": 72,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Bottle & pouch labels",
+        "Hardware box stickers",
+        "QR instruction tags"
+      ],
+      "compatibleSkus": [
+        "Primary Stock L7164",
+        "Generic / Third-Party Packs 12-up A4 (64×72mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7164"
+    },
+    {
+      "slug": "a4-l7165",
+      "shortCode": "L7165",
+      "name": "Avery L7165 Compatible — Parcel Labels 99.1 × 67.7 mm (8-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 4,
+      "perSheet": 8,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 67.7,
+      "marginTopMm": 13.1,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 67.7,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "DHL/Royal Mail A4 parcel slips",
+        "Storage crate labels",
+        "Carton manifests"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7165",
+        "Herma® 4366",
+        "Herma® 4460"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7165"
+    },
+    {
+      "slug": "a4-l7166",
+      "shortCode": "L7166",
+      "name": "Avery L7166 Compatible — Shipping Labels 99.1 × 93.1 mm (6-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 3,
+      "perSheet": 6,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 93.1,
+      "marginTopMm": 8.85,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 93.1,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Courier shipping labels",
+        "Large product packaging",
+        "Pallet ID tags"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7166",
+        "Herma® 4367"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7166"
+    },
+    {
+      "slug": "a4-l7168",
+      "shortCode": "L7168",
+      "name": "Avery L7168 Compatible — Shipping Labels 199.6 × 143.5 mm (2-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 1,
+      "rows": 2,
+      "perSheet": 2,
+      "labelWidthMm": 199.6,
+      "labelHeightMm": 143.5,
+      "marginTopMm": 5,
+      "marginLeftMm": 5.2,
+      "pitchXMm": 199.6,
+      "pitchYMm": 143.5,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "A5-sized freight labels on A4",
+        "Export carton placards",
+        "Pallet sheets"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK L7168",
+        "Herma® 4370"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7168"
+    },
+    {
+      "slug": "a4-l7169",
+      "shortCode": "L7169",
+      "name": "Avery L7169 Compatible — Large Shipping Labels 99.1 × 139 mm (4-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 2,
+      "perSheet": 4,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 139,
+      "marginTopMm": 9.5,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 139,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Courier waybills",
+        "Large box labels",
+        "FBA master cartons"
+      ],
+      "compatibleSkus": [
+        "Primary Stock L7169",
+        "Generic / Third-Party Packs 4-up A4 (99×139mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7169"
+    },
+    {
+      "slug": "a4-l7173",
+      "shortCode": "L7173",
+      "name": "Avery L7173 Compatible — Shipping Labels 99.1 × 57 mm (10-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 5,
+      "perSheet": 10,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 57,
+      "marginTopMm": 6,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 57,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Standard EU shipping boxes",
+        "Barcode bin cards",
+        "Archive labels"
+      ],
+      "compatibleSkus": [
+        "Primary Stock L7173",
+        "Generic / Third-Party Packs 10-up A4 (99×57mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7173"
+    },
+    {
+      "slug": "a4-l7157",
+      "shortCode": "L7157",
+      "name": "Avery L7157 Compatible — Mini Address & Barcode 64 × 24.3 mm (33-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 11,
+      "perSheet": 33,
+      "labelWidthMm": 64,
+      "labelHeightMm": 24.3,
+      "marginTopMm": 14.85,
+      "marginLeftMm": 6.4,
+      "pitchXMm": 66.6,
+      "pitchYMm": 24.3,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Return addresses",
+        "Compact EAN-13 stickers",
+        "Lab sample labels"
+      ],
+      "compatibleSkus": [
+        "Primary Stock L7157",
+        "Generic / Third-Party Packs 33-up A4 (64×24mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l7157"
+    },
+    {
+      "slug": "a4-j8160",
+      "shortCode": "J8160",
+      "name": "Avery J8160 Compatible — Inkjet Address Labels 63.5 × 38.1 mm (21-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 7,
+      "perSheet": 21,
+      "labelWidthMm": 63.5,
+      "labelHeightMm": 38.1,
+      "marginTopMm": 15.1,
+      "marginLeftMm": 7.2,
+      "pitchXMm": 66,
+      "pitchYMm": 38.1,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Inkjet A4 mailings",
+        "Small business packaging",
+        "School/office folders"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK J8160",
+        "Avery® EU/UK L7160",
+        "Herma® 4360",
+        "Herma® 4270",
+        "Herma® 4453",
+        "Sigel® LA110"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-j8160"
+    },
+    {
+      "slug": "a4-j8163",
+      "shortCode": "J8163",
+      "name": "Avery J8163 Compatible — Inkjet Parcel Labels 99.1 × 38.1 mm (14-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 2,
+      "rows": 7,
+      "perSheet": 14,
+      "labelWidthMm": 99.1,
+      "labelHeightMm": 38.1,
+      "marginTopMm": 15.1,
+      "marginLeftMm": 4.65,
+      "pitchXMm": 101.6,
+      "pitchYMm": 38.1,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Inkjet parcel labels",
+        "Stockroom shelf labels",
+        "Client mailers"
+      ],
+      "compatibleSkus": [
+        "Avery® EU/UK J8163",
+        "Avery® EU/UK L7163",
+        "Herma® 4361",
+        "Herma® 4272",
+        "Herma® 4454",
+        "Sigel® LA115"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-j8163"
+    },
+    {
+      "slug": "a4-l4736",
+      "shortCode": "L4736",
+      "name": "Avery L4736 Compatible — Mini Asset & Barcode 45.7 × 21.2 mm (48-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 4,
+      "rows": 12,
+      "perSheet": 48,
+      "labelWidthMm": 45.7,
+      "labelHeightMm": 21.2,
+      "marginTopMm": 21.3,
+      "marginLeftMm": 9.75,
+      "pitchXMm": 48.25,
+      "pitchYMm": 21.2,
+      "cornerRadiusMm": 1.5,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "IT asset tags",
+        "Jewelry & electronics barcodes",
+        "Micro component bins"
+      ],
+      "compatibleSkus": [
+        "Primary Stock L4736",
+        "Generic / Third-Party Packs 48-up A4 (46×21mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-l4736"
+    },
+    {
+      "slug": "a4-3474",
+      "shortCode": "3474",
+      "name": "Avery 3474 Compatible — Full-Bleed A4 Grid 70 × 29.7 mm (30-up)",
+      "category": "eu-a4",
+      "categoryLabel": "EU / UK A4 (210 × 297 mm)",
+      "isThermal": false,
+      "pageSizeName": "A4 (210 × 297 mm)",
+      "pageWidthMm": 210,
+      "pageHeightMm": 297,
+      "cols": 3,
+      "rows": 10,
+      "perSheet": 30,
+      "labelWidthMm": 70,
+      "labelHeightMm": 29.7,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 70,
+      "pitchYMm": 29.7,
+      "cornerRadiusMm": 0,
+      "shape": "rect",
+      "printers": [
+        "Brother Laser A4",
+        "HP OfficeJet A4",
+        "Canon i-SENSYS",
+        "Epson WorkForce"
+      ],
+      "useCases": [
+        "Zero-margin EU shipping addresses",
+        "Price & EAN-13 sheets",
+        "Warehouse SKU grids"
+      ],
+      "compatibleSkus": [
+        "Primary Stock 3474",
+        "Generic / Third-Party Packs 30-up A4 (70×30mm)"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/a4-3474"
+    },
+    {
+      "slug": "thermal-4x6",
+      "shortCode": "4×6\" Thermal",
+      "name": "Thermal Shipping Label 4\" × 6\" (101.6 × 152.4 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "101.6 × 152.4 mm Roll",
+      "pageWidthMm": 101.6,
+      "pageHeightMm": 152.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 152.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 101.6,
+      "pitchYMm": 152.4,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Rollo USB/Wireless",
+        "Zebra ZD421 / ZP450",
+        "Munbyn ITPP941",
+        "JADENS Thermal"
+      ],
+      "useCases": [
+        "USPS/UPS/FedEx/Shopify shipping labels",
+        "Pallet & carton manifests",
+        "Packing slip stickers"
+      ],
+      "compatibleSkus": [
+        "Rollo® / Munbyn® 4×6 Fanfold",
+        "Rollo® / Munbyn® ITPP941 4×6",
+        "Zebra® 10010034",
+        "Zebra® Z-Select 4000D 4×6",
+        "Uline® S-12232",
+        "Betckey® 4×6 Direct Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-4x6"
+    },
+    {
+      "slug": "thermal-4x2",
+      "shortCode": "4×2\" Thermal",
+      "name": "Thermal Carton & Rack Label 4\" × 2\" (101.6 × 50.8 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "101.6 × 50.8 mm Roll",
+      "pageWidthMm": 101.6,
+      "pageHeightMm": 50.8,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 101.6,
+      "pitchYMm": 50.8,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Rollo",
+        "Zebra GK420d / ZD420",
+        "Munbyn"
+      ],
+      "useCases": [
+        "Warehouse rack barcodes",
+        "Tote & bin IDs",
+        "Case pack labels"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 4×2\" Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-4x2"
+    },
+    {
+      "slug": "thermal-4x3",
+      "shortCode": "4×3\" Thermal",
+      "name": "Thermal Box & Product Label 4\" × 3\" (101.6 × 76.2 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "101.6 × 76.2 mm Roll",
+      "pageWidthMm": 101.6,
+      "pageHeightMm": 76.2,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 76.2,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 101.6,
+      "pitchYMm": 76.2,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Rollo",
+        "Zebra ZD421",
+        "Munbyn"
+      ],
+      "useCases": [
+        "3PL carton labels",
+        "Food/nutrition batch stickers",
+        "Parts box labels"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 4×3\" Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-4x3"
+    },
+    {
+      "slug": "thermal-4x1",
+      "shortCode": "4×1\" Thermal",
+      "name": "Thermal Shelf Strip Label 4\" × 1\" (101.6 × 25.4 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "101.6 × 25.4 mm Roll",
+      "pageWidthMm": 101.6,
+      "pageHeightMm": 25.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 101.6,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Zebra ZD420",
+        "Rollo",
+        "TSC TE200"
+      ],
+      "useCases": [
+        "Shelf location strips",
+        "Cable & pipe wraps",
+        "Thin carton barcodes"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 4×1\" Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-4x1"
+    },
+    {
+      "slug": "thermal-3x2",
+      "shortCode": "3×2\" Thermal",
+      "name": "Thermal Inventory Label 3\" × 2\" (76.2 × 50.8 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "76.2 × 50.8 mm Roll",
+      "pageWidthMm": 76.2,
+      "pageHeightMm": 50.8,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 76.2,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 76.2,
+      "pitchYMm": 50.8,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Rollo",
+        "Zebra LP2844",
+        "Munbyn"
+      ],
+      "useCases": [
+        "FBA polybag suffocation/SKU labels",
+        "Retail box tags",
+        "QR + Price stickers"
+      ],
+      "compatibleSkus": [
+        "Rollo® / Munbyn® 3×2 Thermal",
+        "Rollo® / Munbyn® 76×51 mm",
+        "Zebra® 3×2 Direct Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-3x2"
+    },
+    {
+      "slug": "thermal-3x1",
+      "shortCode": "3×1\" Thermal",
+      "name": "Thermal FBA & Shelf Label 3\" × 1\" (76.2 × 25.4 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "76.2 × 25.4 mm Roll",
+      "pageWidthMm": 76.2,
+      "pageHeightMm": 25.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 76.2,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 76.2,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Zebra ZD410",
+        "Rollo",
+        "Munbyn"
+      ],
+      "useCases": [
+        "Amazon FBA FNSKU labels",
+        "Retail shelf tags",
+        "Return address stickers"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 3×1\" Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-3x1"
+    },
+    {
+      "slug": "thermal-2-25x1-25",
+      "shortCode": "2.25×1.25\" FBA",
+      "name": "Thermal FBA Barcode Label 2.25\" × 1.25\" (57.2 × 31.8 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "57.1 × 31.8 mm Roll",
+      "pageWidthMm": 57.15,
+      "pageHeightMm": 31.75,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 57.15,
+      "labelHeightMm": 31.75,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 57.15,
+      "pitchYMm": 31.75,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Rollo",
+        "Zebra ZD410 / LP2824",
+        "Dymo 4XL",
+        "Munbyn"
+      ],
+      "useCases": [
+        "Amazon FBA FNSKU barcode rolls",
+        "Retail UPC-A/EAN-13 stickers",
+        "Apparel hangtag stickers"
+      ],
+      "compatibleSkus": [
+        "Rollo® / Munbyn® 2.25×1.25 FBA",
+        "Rollo® / Munbyn® 57×32 mm",
+        "Zebra® 10010037",
+        "Zebra® 10010038",
+        "Dymo® Equivalent 30334",
+        "Dymo® Equivalent S0722540",
+        "Betckey® FNSKU 2.25×1.25",
+        "Betckey® HL-30334"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-2-25x1-25"
+    },
+    {
+      "slug": "thermal-2x1",
+      "shortCode": "2×1\" Barcode",
+      "name": "Thermal SKU Barcode Label 2\" × 1\" (50.8 × 25.4 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "50.8 × 25.4 mm Roll",
+      "pageWidthMm": 50.8,
+      "pageHeightMm": 25.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 50.8,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 50.8,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Zebra ZD410",
+        "Rollo",
+        "Munbyn",
+        "Phomemo M110"
+      ],
+      "useCases": [
+        "Retail SKU & UPC barcodes",
+        "Inventory bin tags",
+        "Small jar & vial stickers"
+      ],
+      "compatibleSkus": [
+        "Rollo® / Munbyn® 2×1 Thermal",
+        "Rollo® / Munbyn® 51×25 mm",
+        "Zebra® 10010035",
+        "Uline® S-15971"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-2x1"
+    },
+    {
+      "slug": "thermal-2x2",
+      "shortCode": "2×2\" Square",
+      "name": "Thermal Square QR Label 2\" × 2\" (50.8 × 50.8 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "50.8 × 50.8 mm Roll",
+      "pageWidthMm": 50.8,
+      "pageHeightMm": 50.8,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 50.8,
+      "labelHeightMm": 50.8,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 50.8,
+      "pitchYMm": 50.8,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Rollo",
+        "Munbyn",
+        "Phomemo M220"
+      ],
+      "useCases": [
+        "Square QR inventory stickers",
+        "Coffee bag & bakery seals",
+        "Asset check-in tags"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 2×2\" Square"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-2x2"
+    },
+    {
+      "slug": "thermal-2-25x4",
+      "shortCode": "2.25×4\" Thermal",
+      "name": "Thermal Specimen & Hangtag 2.25\" × 4\" (57.2 × 101.6 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "57.1 × 101.6 mm Roll",
+      "pageWidthMm": 57.15,
+      "pageHeightMm": 101.6,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 57.15,
+      "labelHeightMm": 101.6,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 57.15,
+      "pitchYMm": 101.6,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Zebra ZD421",
+        "Rollo",
+        "Dymo 4XL"
+      ],
+      "useCases": [
+        "Lab & pharmacy bottles",
+        "Apparel hangtags",
+        "Narrow shelf bin tags"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 2.25×4\" Thermal"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-2-25x4"
+    },
+    {
+      "slug": "thermal-1-5x1",
+      "shortCode": "1.5×1\" Mini",
+      "name": "Thermal Mini Barcode 1.5\" × 1\" (38.1 × 25.4 mm)",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "38.1 × 25.4 mm Roll",
+      "pageWidthMm": 38.1,
+      "pageHeightMm": 25.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 38.1,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 38.1,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Zebra ZD410",
+        "Phomemo M110",
+        "Rollo"
+      ],
+      "useCases": [
+        "Jewelry & eyewear tags",
+        "Mini price stickers",
+        "Electronics component codes"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 1.5×1\" Mini"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-1-5x1"
+    },
+    {
+      "slug": "thermal-100x150mm",
+      "shortCode": "100×150mm",
+      "name": "Thermal International Waybill 100 × 150 mm",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "100.0 × 150.0 mm Roll",
+      "pageWidthMm": 100,
+      "pageHeightMm": 150,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 100,
+      "labelHeightMm": 150,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 100,
+      "pitchYMm": 150,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Munbyn",
+        "Rollo",
+        "Zebra ZD421",
+        "HPRT N41"
+      ],
+      "useCases": [
+        "Royal Mail / DPD / DHL 100×150mm",
+        "Shopee & Lazada waybills",
+        "Warehouse dispatch"
+      ],
+      "compatibleSkus": [
+        "Zebra® / Munbyn® 100×150 mm Thermal",
+        "Rollo® / Betckey® 100×150 mm Metric 4×6"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-100x150mm"
+    },
+    {
+      "slug": "thermal-50x30mm",
+      "shortCode": "50×30mm",
+      "name": "Thermal Metric SKU Label 50 × 30 mm",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "50.0 × 30.0 mm Roll",
+      "pageWidthMm": 50,
+      "pageHeightMm": 30,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 50,
+      "labelHeightMm": 30,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 50,
+      "pitchYMm": 30,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Phomemo M110",
+        "NIIMBOT B21",
+        "Zebra ZD410",
+        "Xprinter"
+      ],
+      "useCases": [
+        "Metric SKU & price stickers",
+        "QR warranty labels",
+        "Small parts pouches"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 50×30mm"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-50x30mm"
+    },
+    {
+      "slug": "thermal-60x40mm",
+      "shortCode": "60×40mm",
+      "name": "Thermal Metric Warehouse Label 60 × 40 mm",
+      "category": "thermal-roll",
+      "categoryLabel": "Thermal Roll (Rollo / Zebra / Munbyn)",
+      "isThermal": true,
+      "pageSizeName": "60.0 × 40.0 mm Roll",
+      "pageWidthMm": 60,
+      "pageHeightMm": 40,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 60,
+      "labelHeightMm": 40,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 60,
+      "pitchYMm": 40,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Xprinter XP-365B",
+        "Zebra ZD421",
+        "Munbyn"
+      ],
+      "useCases": [
+        "Warehouse shelf tags",
+        "Food prep & date labels",
+        "Batch EAN-13 stickers"
+      ],
+      "compatibleSkus": [
+        "Generic Thermal Stock 60×40mm"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/thermal-60x40mm"
+    },
+    {
+      "slug": "brother-dk-1201",
+      "shortCode": "DK-1201",
+      "name": "Brother DK-1201 Die-Cut Address Label (90 × 29 mm)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "90.0 × 29.0 mm Roll",
+      "pageWidthMm": 90,
+      "pageHeightMm": 29,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 90,
+      "labelHeightMm": 29,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 90,
+      "pitchYMm": 29,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-700",
+        "Brother QL-800",
+        "Brother QL-810W",
+        "Brother QL-1100"
+      ],
+      "useCases": [
+        "Standard envelope addresses",
+        "Office file tabs",
+        "Visitor badge strips"
+      ],
+      "compatibleSkus": [
+        "Brother® Genuine DK-1201",
+        "Brother® Genuine DK-11201",
+        "Betckey® DK-1201 Replacement",
+        "HouseLabels® HL-11201"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-1201"
+    },
+    {
+      "slug": "brother-dk-1202",
+      "shortCode": "DK-1202",
+      "name": "Brother DK-1202 Shipping Label (62 × 100 mm)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "62.0 × 100.0 mm Roll",
+      "pageWidthMm": 62,
+      "pageHeightMm": 100,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 62,
+      "labelHeightMm": 100,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 62,
+      "pitchYMm": 100,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-800",
+        "Brother QL-820NWB",
+        "Brother QL-1110NWB"
+      ],
+      "useCases": [
+        "Small parcel shipping",
+        "Name badges",
+        "Warehouse bin cards"
+      ],
+      "compatibleSkus": [
+        "Brother® Genuine DK-1202",
+        "Brother® Genuine DK-11202",
+        "Betckey® DK-1202 Replacement"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-1202"
+    },
+    {
+      "slug": "brother-dk-1204",
+      "shortCode": "DK-1204",
+      "name": "Brother DK-1204 Multi-Purpose Return Label (54 × 17 mm)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "54.0 × 17.0 mm Roll",
+      "pageWidthMm": 54,
+      "pageHeightMm": 17,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 54,
+      "labelHeightMm": 17,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 54,
+      "pitchYMm": 17,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-700",
+        "Brother QL-800",
+        "Brother QL-810W"
+      ],
+      "useCases": [
+        "Return addresses",
+        "Asset serial barcodes",
+        "Spice & drawer tags"
+      ],
+      "compatibleSkus": [
+        "Hardware Cartridge DK-1204"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-1204"
+    },
+    {
+      "slug": "brother-dk-1208",
+      "shortCode": "DK-1208",
+      "name": "Brother DK-1208 Large Address Label (90 × 38 mm)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "90.0 × 38.0 mm Roll",
+      "pageWidthMm": 90,
+      "pageHeightMm": 38,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 90,
+      "labelHeightMm": 38,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 90,
+      "pitchYMm": 38,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-800",
+        "Brother QL-820NWB",
+        "Brother QL-1100"
+      ],
+      "useCases": [
+        "4-line business addresses",
+        "Shipping return slips",
+        "Shelf barcodes"
+      ],
+      "compatibleSkus": [
+        "Hardware Cartridge DK-1208"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-1208"
+    },
+    {
+      "slug": "brother-dk-1209",
+      "shortCode": "DK-1209",
+      "name": "Brother DK-1209 Small Address Label (62 × 29 mm)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "62.0 × 29.0 mm Roll",
+      "pageWidthMm": 62,
+      "pageHeightMm": 29,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 62,
+      "labelHeightMm": 29,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 62,
+      "pitchYMm": 29,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-700",
+        "Brother QL-800",
+        "Brother QL-820NWB"
+      ],
+      "useCases": [
+        "Compact SKU barcodes",
+        "Envelope addresses",
+        "Parts bin stickers"
+      ],
+      "compatibleSkus": [
+        "Brother® Genuine DK-1209",
+        "Brother® Genuine DK-11209",
+        "Betckey® DK-1209 Replacement"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-1209"
+    },
+    {
+      "slug": "brother-dk-1241",
+      "shortCode": "DK-1241",
+      "name": "Brother DK-1241 Large Shipping 4\" × 6\" (102 × 152 mm)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "102.0 × 152.0 mm Roll",
+      "pageWidthMm": 102,
+      "pageHeightMm": 152,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 102,
+      "labelHeightMm": 152,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 102,
+      "pitchYMm": 152,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-1100",
+        "Brother QL-1110NWB"
+      ],
+      "useCases": [
+        "Full 4×6 carrier shipping labels",
+        "FBA carton barcodes",
+        "Pallet tags"
+      ],
+      "compatibleSkus": [
+        "Brother® Genuine DK-1241",
+        "Brother® Genuine DK-11241",
+        "Betckey® DK-1241 4×6"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-1241"
+    },
+    {
+      "slug": "brother-dk-2205",
+      "shortCode": "DK-2205",
+      "name": "Brother DK-2205 Continuous Tape (62 × 50 mm cut)",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "62.0 × 50.0 mm Roll",
+      "pageWidthMm": 62,
+      "pageHeightMm": 50,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 62,
+      "labelHeightMm": 50,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 62,
+      "pitchYMm": 50,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Brother QL-700",
+        "Brother QL-800",
+        "Brother QL-1100"
+      ],
+      "useCases": [
+        "Custom length bin labels",
+        "QR equipment tags",
+        "Shelf signs"
+      ],
+      "compatibleSkus": [
+        "Hardware Cartridge DK-2205"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/brother-dk-2205"
+    },
+    {
+      "slug": "dymo-30252",
+      "shortCode": "Dymo 30252",
+      "name": "Dymo 30252 Address Label (89 × 28 mm / 3.5\" × 1.125\")",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "88.9 × 28.6 mm Roll",
+      "pageWidthMm": 88.9,
+      "pageHeightMm": 28.575,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 88.9,
+      "labelHeightMm": 28.575,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 88.9,
+      "pitchYMm": 28.575,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Dymo LabelWriter 450",
+        "Dymo LabelWriter 550",
+        "Dymo 4XL"
+      ],
+      "useCases": [
+        "Standard office mailing",
+        "File folder strips",
+        "Short SKU barcodes"
+      ],
+      "compatibleSkus": [
+        "Dymo® Genuine 30252",
+        "Dymo® Genuine S0722370",
+        "Betckey® 30252 Replacement",
+        "HouseLabels® HL-30252"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/dymo-30252"
+    },
+    {
+      "slug": "dymo-30256",
+      "shortCode": "Dymo 30256",
+      "name": "Dymo 30256 Shipping Label (102 × 59 mm / 4\" × 2.31\")",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "101.6 × 58.7 mm Roll",
+      "pageWidthMm": 101.6,
+      "pageHeightMm": 58.7,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 101.6,
+      "labelHeightMm": 58.7,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 101.6,
+      "pitchYMm": 58.7,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Dymo LabelWriter 450 Twin Turbo",
+        "Dymo 550",
+        "Dymo 4XL"
+      ],
+      "useCases": [
+        "Package shipping labels",
+        "Name badges",
+        "Warehouse bin barcodes"
+      ],
+      "compatibleSkus": [
+        "Dymo® Genuine 30256",
+        "Dymo® Genuine S0722430",
+        "Betckey® 30256 Replacement",
+        "HouseLabels® HL-30256"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/dymo-30256"
+    },
+    {
+      "slug": "dymo-30334",
+      "shortCode": "Dymo 30334",
+      "name": "Dymo 30334 Multi-Purpose Label (57 × 32 mm / 2.25\" × 1.25\")",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "57.1 × 31.8 mm Roll",
+      "pageWidthMm": 57.15,
+      "pageHeightMm": 31.75,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 57.15,
+      "labelHeightMm": 31.75,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 57.15,
+      "pitchYMm": 31.75,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Dymo LabelWriter 450",
+        "Dymo LabelWriter 550",
+        "Dymo 4XL"
+      ],
+      "useCases": [
+        "Amazon FBA FNSKU barcodes",
+        "Retail price/UPC tags",
+        "Inventory drawers"
+      ],
+      "compatibleSkus": [
+        "Dymo® Genuine 30334",
+        "Dymo® Genuine S0722540",
+        "Betckey® 30334 FBA FNSKU",
+        "HouseLabels® HL-30334"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/dymo-30334"
+    },
+    {
+      "slug": "dymo-30336",
+      "shortCode": "Dymo 30336",
+      "name": "Dymo 30336 Small Barcode Label (54 × 25 mm / 2.125\" × 1\")",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "54.0 × 25.4 mm Roll",
+      "pageWidthMm": 53.975,
+      "pageHeightMm": 25.4,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 53.975,
+      "labelHeightMm": 25.4,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 53.975,
+      "pitchYMm": 25.4,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Dymo LabelWriter 450",
+        "Dymo LabelWriter 550"
+      ],
+      "useCases": [
+        "Small SKU barcodes",
+        "Jewelry & cable stickers",
+        "Return addresses"
+      ],
+      "compatibleSkus": [
+        "Dymo® Genuine 30336",
+        "Dymo® Genuine S0722550",
+        "Betckey® 30336 Replacement",
+        "HouseLabels® HL-30336"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/dymo-30336"
+    },
+    {
+      "slug": "dymo-30321",
+      "shortCode": "Dymo 30321",
+      "name": "Dymo 30321 Large Address Label (89 × 36 mm / 3.5\" × 1.4\")",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "88.9 × 35.6 mm Roll",
+      "pageWidthMm": 88.9,
+      "pageHeightMm": 35.56,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 88.9,
+      "labelHeightMm": 35.56,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 88.9,
+      "pitchYMm": 35.56,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Dymo LabelWriter 450",
+        "Dymo LabelWriter 550",
+        "Dymo 4XL"
+      ],
+      "useCases": [
+        "4–5 line shipping addresses",
+        "Box content stickers",
+        "Asset ID tags"
+      ],
+      "compatibleSkus": [
+        "Hardware Cartridge Dymo 30321"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/dymo-30321"
+    },
+    {
+      "slug": "dymo-1744907",
+      "shortCode": "Dymo 4XL",
+      "name": "Dymo 1744907 4XL Shipping Label (104 × 159 mm / 4\" × 6\")",
+      "category": "brother-dymo",
+      "categoryLabel": "Brother QL & Dymo LabelWriter",
+      "isThermal": true,
+      "pageSizeName": "104.0 × 159.0 mm Roll",
+      "pageWidthMm": 104,
+      "pageHeightMm": 159,
+      "cols": 1,
+      "rows": 1,
+      "perSheet": 1,
+      "labelWidthMm": 104,
+      "labelHeightMm": 159,
+      "marginTopMm": 0,
+      "marginLeftMm": 0,
+      "pitchXMm": 104,
+      "pitchYMm": 159,
+      "cornerRadiusMm": 2,
+      "shape": "rect",
+      "printers": [
+        "Dymo LabelWriter 4XL",
+        "Dymo LabelWriter 5XL"
+      ],
+      "useCases": [
+        "UPS/FedEx/USPS 4×6 shipping",
+        "Ecommerce batch fulfillment",
+        "Master carton labels"
+      ],
+      "compatibleSkus": [
+        "Dymo® Genuine 1744907",
+        "Dymo® Genuine S0904980",
+        "Betckey® 1744907 4×6",
+        "HouseLabels® HL-1744907"
+      ],
+      "calibrationUrl": "https://csvlabelmaker.com/templates/dymo-1744907"
+    }
+  ]
+}

@@ -11,6 +11,19 @@ Interactive visual preview & free 1-page 100% scale alignment test PDFs: **[csvl
 - **[Vector Barcode & QR Generator](https://csvlabelmaker.com/bulk-barcode-label-generator)** — Code-128 Auto (B+C), Code-39, UPC-A, EAN-13, and QR codes rendered in native PDF points.
 - **[Thermal 4×6 & Roll Label Studio](https://csvlabelmaker.com/thermal-label-maker)** — Rollo, Zebra ZD421, Munbyn, Brother DK, and Dymo 1:1 roll PDFs.
 
+## Printable 1:1 Alignment Test PDFs (`calibration-pdfs/`)
+
+Pre-rendered 1-page vector calibration sheets (`100% / Actual Size`, `30mm` physical scale check ruler + center crosshairs) for the 15 most common sheets and thermal rolls:
+
+- [Avery 5160 (30-up US Letter)](./calibration-pdfs/avery-5160-100pct-alignment-test.pdf) · [Avery 8160 Inkjet](./calibration-pdfs/avery-8160-100pct-alignment-test.pdf)
+- [Avery 5163 / 8163 (10-up Shipping)](./calibration-pdfs/avery-5163-100pct-alignment-test.pdf) · [Avery 5164 (6-up)](./calibration-pdfs/avery-5164-100pct-alignment-test.pdf)
+- [Avery 5167 (80-up Return Address)](./calibration-pdfs/avery-5167-100pct-alignment-test.pdf) · [Avery 22806 (2" Square)](./calibration-pdfs/avery-22806-100pct-alignment-test.pdf)
+- [EU A4 L7160 (21-up)](./calibration-pdfs/a4-l7160-100pct-alignment-test.pdf) · [EU A4 L7163 (14-up)](./calibration-pdfs/a4-l7163-100pct-alignment-test.pdf)
+- [4×6" Thermal Shipping Roll](./calibration-pdfs/thermal-4x6-100pct-alignment-test.pdf) · [2.25×1.25" Amazon FBA Roll](./calibration-pdfs/thermal-2-25x1-25-100pct-alignment-test.pdf)
+- [Brother DK-1201](./calibration-pdfs/brother-dk-1201-100pct-alignment-test.pdf) · [Dymo 30252](./calibration-pdfs/dymo-30252-100pct-alignment-test.pdf)
+
+Need custom `0.1mm` X/Y hardware offset compensation or free Nonprofit / `.edu` / Public Library batch access? Use the browser-local studio at **[csvlabelmaker.com/fix-misaligned-avery-labels](https://csvlabelmaker.com/fix-misaligned-avery-labels)** and **[csvlabelmaker.com/about#nonprofit-grant](https://csvlabelmaker.com/about#nonprofit-grant)**.
+
 ## PDF Coordinate Conversion (`mm` → `pt`)
 
 All values in `specs.json` and `specs.csv` use exact **millimeters**. Standard PDF user-space units equal `1/72 inch`:

@@ -63,14 +63,14 @@ export function labelBoxMm(spec: Spec, row: number, col: number, offsetXMm = 0, 
 | `5163` | US Letter (8.5" × 11") | 2 × 5 (10) | 101.60 × 50.80 | 12.70 / 4.13 | 106.05 / 50.80 | Avery® 5163, Avery® 5263, Avery® 5963 | [Spec](https://csvlabelmaker.com/templates/avery-5163) |
 | `5164` | US Letter (8.5" × 11") | 2 × 3 (6) | 101.60 × 84.66 | 12.70 / 4.13 | 106.05 / 84.66 | Avery® 5164, Avery® 5264, Avery® 8164 | [Spec](https://csvlabelmaker.com/templates/avery-5164) |
 | `5165` | US Letter (8.5" × 11") | 1 × 1 (1) | 215.90 × 279.40 | 0.00 / 0.00 | 215.90 / 279.40 | Avery® 5165, Avery® 5265, Avery® 8165 | [Spec](https://csvlabelmaker.com/templates/avery-5165) |
-| `5167` | US Letter (8.5" × 11") | 4 × 20 (80) | 44.45 × 12.70 | 12.70 / 7.62 | 52.70 / 12.70 | Avery® 5167, Avery® 5267, Avery® 8167 | [Spec](https://csvlabelmaker.com/templates/avery-5167) |
+| `5167` | US Letter (8.5" × 11") | 4 × 20 (80) | 44.45 × 12.70 | 12.70 / 7.14 | 52.39 / 12.70 | Avery® 5167, Avery® 5267, Avery® 8167 | [Spec](https://csvlabelmaker.com/templates/avery-5167) |
 | `5168` | US Letter (8.5" × 11") | 2 × 2 (4) | 88.90 × 127.00 | 12.70 / 12.70 | 101.60 / 127.00 | Avery® 5168, OnlineLabels® OL200, SheetLabels® SL108 | [Spec](https://csvlabelmaker.com/templates/avery-5168) |
-| `5195` | US Letter (8.5" × 11") | 4 × 15 (60) | 44.45 × 16.94 | 12.70 / 7.62 | 52.70 / 16.94 | Avery® 5195, Avery® 8195, OnlineLabels® OL32 | [Spec](https://csvlabelmaker.com/templates/avery-5195) |
+| `5195` | US Letter (8.5" × 11") | 4 × 15 (60) | 44.45 × 16.94 | 12.70 / 7.14 | 52.39 / 16.94 | Avery® 5195, Avery® 8195, OnlineLabels® OL32 | [Spec](https://csvlabelmaker.com/templates/avery-5195) |
 | `5260` | US Letter (8.5" × 11") | 3 × 10 (30) | 66.67 × 25.40 | 12.70 / 4.76 | 69.85 / 25.40 | Avery® 5260, Avery® 5160, Avery® 8160 | [Spec](https://csvlabelmaker.com/templates/avery-5260) |
 | `5262` | US Letter (8.5" × 11") | 2 × 7 (14) | 101.60 × 33.86 | 21.16 / 4.13 | 106.05 / 33.86 | Avery® 5262, Avery® 5162, Avery® 8162 | [Spec](https://csvlabelmaker.com/templates/avery-5262) |
 | `5263` | US Letter (8.5" × 11") | 2 × 5 (10) | 101.60 × 50.80 | 12.70 / 4.13 | 106.05 / 50.80 | Avery® 5263, Avery® 5163, Avery® 8163 | [Spec](https://csvlabelmaker.com/templates/avery-5263) |
 | `5264` | US Letter (8.5" × 11") | 2 × 3 (6) | 101.60 × 84.66 | 12.70 / 4.13 | 106.05 / 84.66 | Avery® 5264, Avery® 5164, Avery® 8164 | [Spec](https://csvlabelmaker.com/templates/avery-5264) |
-| `5267` | US Letter (8.5" × 11") | 4 × 20 (80) | 44.45 × 12.70 | 12.70 / 7.62 | 52.70 / 12.70 | Avery® 5267, Avery® 5167, Avery® 8167 | [Spec](https://csvlabelmaker.com/templates/avery-5267) |
+| `5267` | US Letter (8.5" × 11") | 4 × 20 (80) | 44.45 × 12.70 | 12.70 / 7.14 | 52.39 / 12.70 | Avery® 5267, Avery® 5167, Avery® 8167 | [Spec](https://csvlabelmaker.com/templates/avery-5267) |
 | `5366` | US Letter (8.5" × 11") | 2 × 15 (30) | 87.31 × 16.94 | 12.70 / 15.88 | 96.84 / 16.94 | Avery® 5366, Avery® 5066, OnlineLabels® OL225 | [Spec](https://csvlabelmaker.com/templates/avery-5366) |
 | `5395` | US Letter (8.5" × 11") | 2 × 4 (8) | 85.72 × 59.26 | 21.16 / 19.05 | 92.08 / 59.26 | Avery® 5395, Avery® 8395, OnlineLabels® OL5395 | [Spec](https://csvlabelmaker.com/templates/avery-5395) |
 | `8160` | US Letter (8.5" × 11") | 3 × 10 (30) | 66.67 × 25.40 | 12.70 / 4.76 | 69.85 / 25.40 | Avery® 8160, Avery® 5160, Avery® 5260 | [Spec](https://csvlabelmaker.com/templates/avery-8160) |
@@ -78,7 +78,7 @@ export function labelBoxMm(spec: Spec, row: number, col: number, offsetXMm = 0, 
 | `8162` | US Letter (8.5" × 11") | 2 × 7 (14) | 101.60 × 33.86 | 21.16 / 4.13 | 106.05 / 33.86 | Avery® 8162, Avery® 5162, Avery® 5262 | [Spec](https://csvlabelmaker.com/templates/avery-8162) |
 | `8163` | US Letter (8.5" × 11") | 2 × 5 (10) | 101.60 × 50.80 | 12.70 / 4.13 | 106.05 / 50.80 | Avery® 8163, Avery® 5163, Avery® 5263 | [Spec](https://csvlabelmaker.com/templates/avery-8163) |
 | `8164` | US Letter (8.5" × 11") | 2 × 3 (6) | 101.60 × 84.66 | 12.70 / 4.13 | 106.05 / 84.66 | Avery® 8164, Avery® 5164, Avery® 5264 | [Spec](https://csvlabelmaker.com/templates/avery-8164) |
-| `8167` | US Letter (8.5" × 11") | 4 × 20 (80) | 44.45 × 12.70 | 12.70 / 7.62 | 52.70 / 12.70 | Avery® 8167, Avery® 5167, Avery® 5267 | [Spec](https://csvlabelmaker.com/templates/avery-8167) |
+| `8167` | US Letter (8.5" × 11") | 4 × 20 (80) | 44.45 × 12.70 | 12.70 / 7.14 | 52.39 / 12.70 | Avery® 8167, Avery® 5167, Avery® 5267 | [Spec](https://csvlabelmaker.com/templates/avery-8167) |
 | `22806` | US Letter (8.5" × 11") | 3 × 4 (12) | 50.80 × 50.80 | 19.05 / 15.88 | 66.67 / 63.50 | Avery® 22806, OnlineLabels® OL5100, SheetLabels® SL523 | [Spec](https://csvlabelmaker.com/templates/avery-22806) |
 | `22807` | US Letter (8.5" × 11") | 3 × 4 (12) | 50.80 × 50.80 | 19.05 / 15.88 | 66.67 / 63.50 | Avery® 22807, Avery® 22817, OnlineLabels® OL5375 | [Spec](https://csvlabelmaker.com/templates/avery-22807) |
 | `22808` | US Letter (8.5" × 11") | 2 × 4 (8) | 84.66 × 50.80 | 19.05 / 17.46 | 96.27 / 63.50 | Avery® 22808, OnlineLabels® OL625, SheetLabels® SL530 | [Spec](https://csvlabelmaker.com/templates/avery-22808) |
